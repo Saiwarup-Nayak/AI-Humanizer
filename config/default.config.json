@@ -1,0 +1,31 @@
+{
+  "companyName": "Client A",
+  "administratorEmail": "",
+  "googleSheetId": "",
+  "driveFolders": {
+    "originalDocuments": "",
+    "originalText": "",
+    "humanizedDocuments": "",
+    "originalityFindings": "",
+    "finalPdfReports": "",
+    "templates": ""
+  },
+  "googleDocsTemplateId": "",
+  "geminiModel": "gemini-3.1-flash-lite",
+  "maxFileSizeMB": 10,
+  "minChunkWords": 300,
+  "maxChunkWords": 500,
+  "aiScoreThreshold": 40,
+  "plagiarismThreshold": 10,
+  "maxRewriteAttempts": 2,
+  "maxWebSearches": 20,
+  "postRewriteSearchReserve": 6,
+  "maxOutputLengthRatio": 1.3,
+  "enableWebSearch": true,
+  "timezone": "Asia/Kolkata",
+  "branding": {
+    "primaryColor": "#17365D",
+    "accentColor": "#2F75B5",
+    "logoPlaceholder": "CLIENT A"
+  }
+}

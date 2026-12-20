@@ -1,0 +1,26 @@
+{
+  "name": "client-a-ai-content-humanizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local n8n workflow for explainable style scoring, web originality checks, selective Gemini editing, reporting and delivery.",
+  "type": "module",
+  "engines": { "node": ">=20.19 <=24" },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "node scripts/start.js",
+    "test": "node --test tests/unit/*.test.js tests/integration/*.test.js",
+    "validate": "node scripts/validate_workflows.js",
+    "generate:samples": "node scripts/generate_samples.js",
+    "generate:templates": "node scripts/generate_templates.js",
+    "prepare": "npm run generate:templates && npm run generate:samples && npm run validate"
+  },
+  "dependencies": {
+    "docx": "9.5.1",
+    "dotenv": "17.2.3",
+    "mammoth": "1.11.0",
+    "n8n": "2.49.8",
+    "pdf-parse": "1.1.1",
+    "pdfkit": "0.17.2",
+    "xlsx": "0.18.5"
+  }
+}
